@@ -6,6 +6,7 @@ import { Route, Switch, Router as WouterRouter } from 'wouter';
 import { ThemeProvider } from '@/components/ThemeProvider';
 import LoginPage from '@/pages/LoginPage';
 import DashboardPage from '@/pages/DashboardPage';
+import FacebookAccountsPage from '@/pages/FacebookAccountsPage';
 
 const queryClient = new QueryClient();
 
@@ -14,6 +15,7 @@ function Router() {
     <Switch>
       <Route path="/" component={LoginPage} />
       <Route path="/dashboard" component={DashboardPage} />
+      <Route path="/facebook-accounts" component={FacebookAccountsPage} />
       <Route component={NotFound} />
     </Switch>
   );

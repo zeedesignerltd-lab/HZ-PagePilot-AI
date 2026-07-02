@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { useLocation } from 'wouter';
 import { useTheme } from '@/components/ThemeProvider';
 import { FaFacebook } from 'react-icons/fa';
 import { SiMeta } from 'react-icons/si';
@@ -7,6 +8,12 @@ import { Sun, Moon, Eye, EyeOff } from 'lucide-react';
 export default function LoginPage() {
   const { theme, setTheme } = useTheme();
   const [showPassword, setShowPassword] = useState(false);
+  const [, setLocation] = useLocation();
+
+  const handleSignIn = (e: React.FormEvent) => {
+    e.preventDefault();
+    setLocation('/dashboard');
+  };
   
   return (
     <div className="min-h-screen w-full flex items-center justify-center relative overflow-hidden transition-colors duration-500">
@@ -74,7 +81,7 @@ export default function LoginPage() {
         </div>
 
         {/* Form */}
-        <form className="w-full space-y-5" onSubmit={(e) => e.preventDefault()} data-testid="form-login">
+        <form className="w-full space-y-5" onSubmit={handleSignIn} data-testid="form-login">
           
           <div className="space-y-4">
             <div className="relative group">

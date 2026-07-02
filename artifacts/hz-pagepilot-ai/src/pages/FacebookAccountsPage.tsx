@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { useLocation } from 'wouter';
 import { motion } from 'framer-motion';
 import {
   Search, RefreshCw, Plus, Eye, RotateCcw, Unplug,
@@ -102,6 +103,7 @@ const AccountCard = ({
   index: number;
 }) => {
   const [refreshing, setRefreshing] = useState(false);
+  const [, setLocation] = useLocation();
 
   const handleRefresh = () => {
     setRefreshing(true);
@@ -161,6 +163,7 @@ const AccountCard = ({
         {/* View Pages */}
         <button
           type="button"
+          onClick={() => setLocation(`/facebook-pages?account=${account.id}`)}
           className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium bg-indigo-500/10 hover:bg-indigo-500/20 text-indigo-400 hover:text-indigo-300 border border-indigo-500/20 hover:border-indigo-500/40 transition-all duration-150 active:scale-[0.97]"
           data-testid={`btn-view-pages-${account.id}`}
         >

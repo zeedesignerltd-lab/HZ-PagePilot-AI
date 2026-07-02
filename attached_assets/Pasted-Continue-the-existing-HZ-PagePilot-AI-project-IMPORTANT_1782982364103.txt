@@ -1,0 +1,163 @@
+Continue the existing HZ PagePilot AI project.
+
+IMPORTANT:
+
+- Never recreate the project.
+- Never replace previous modules.
+- Keep Login Page, Dashboard and Facebook Account Manager exactly as they are.
+- Maintain the same premium Apple-inspired UI, glassmorphism design and responsive layout.
+- Only extend the project.
+
+Now build the following connected modules:
+
+==========================
+MODULE 1
+Facebook Page Manager
+==========================
+
+When the user clicks "View Pages", open a Page Manager showing only pages of that Facebook account.
+
+Each Page Card must display:
+
+* Page Profile Picture
+* Page Name
+* Facebook Page ID
+* Followers
+* Likes
+* Reach (28 Days)
+* Engagement
+* Videos Uploaded
+* Images Uploaded
+* Remaining Content
+* Scheduled Posts
+* Published Posts
+* Failed Posts
+* Last Published Time
+* Status (Active / Paused)
+
+Buttons:
+
+Upload Content
+
+Open Content Library
+
+Open Scheduler
+
+Analytics
+
+Page Intelligence
+
+Pause
+
+Resume
+
+==========================
+MODULE 2
+Content Library
+==========================
+
+Every Page has its own library.
+
+Support:
+
+Videos
+
+Images
+
+Text Posts
+
+Folder Upload
+
+Google Drive
+
+MEGA
+
+Local Folder
+
+Display:
+
+Total Files
+
+Published Files
+
+Remaining Files
+
+Failed Files
+
+Duplicate Files
+
+Search
+
+Filters
+
+Folder Assignment
+
+==========================
+MODULE 3
+Smart Scheduler
+==========================
+
+Allow scheduling hundreds of videos.
+
+Display:
+
+Calendar View
+
+Queue View
+
+Daily Posts
+
+Posting Times
+
+Start Date
+
+End Date
+
+Retry Failed Posts
+
+Random Mode
+
+Sequential Mode
+
+Estimated Completion Date
+
+==========================
+MODULE 4
+Page Intelligence
+==========================
+
+Display:
+
+Followers
+
+Reach
+
+Engagement
+
+Growth
+
+Watch Time
+
+Remaining Content
+
+Health Score
+
+Best Posting Time
+
+Performance Graphs
+
+Weekly Report
+
+Monthly Report
+
+AI Recommendations
+
+Use only sample demo data.
+
+Do NOT implement Meta APIs.
+
+Do NOT implement authentication.
+
+Do NOT implement backend.
+
+Create only premium frontend UI with navigation between all modules.

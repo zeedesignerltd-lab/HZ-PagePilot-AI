@@ -3,7 +3,7 @@ import { useLocation } from 'wouter';
 import { useTheme } from '@/components/ThemeProvider';
 import { FaFacebook } from 'react-icons/fa';
 import { SiMeta } from 'react-icons/si';
-import { Sun, Moon, Eye, EyeOff } from 'lucide-react';
+import { Sun, Moon, Eye, EyeOff, Zap } from 'lucide-react';
 
 export default function LoginPage() {
   const { theme, setTheme } = useTheme();
@@ -170,24 +170,58 @@ export default function LoginPage() {
         </div>
 
         <div className="w-full space-y-3">
-          <button 
-            type="button"
-            className="w-full bg-[#1877F2]/10 hover:bg-[#1877F2]/20 border border-[#1877F2]/20 text-[#1877F2] dark:text-[#1877F2] dark:hover:text-[#1877F2] rounded-xl py-3 px-4 text-sm font-medium flex items-center justify-center gap-3 transition-colors duration-200 active:scale-[0.98]"
-            data-testid="button-login-facebook"
-          >
-            <FaFacebook className="w-5 h-5" />
-            Continue with Facebook
-          </button>
-          
-          <button 
-            type="button"
-            className="w-full bg-gradient-to-r from-[#0082FB]/10 to-[#0082FB]/5 hover:from-[#0082FB]/20 hover:to-[#0082FB]/10 border border-[#0082FB]/20 text-foreground rounded-xl py-3 px-4 text-sm font-medium flex items-center justify-center gap-3 transition-all duration-200 active:scale-[0.98]"
-            data-testid="button-login-meta"
-          >
-            <SiMeta className="w-5 h-5 text-[#0082FB]" />
-            Connect with Meta
-          </button>
+          {/* Facebook — Coming Soon */}
+          <div className="relative">
+            <button 
+              type="button"
+              disabled
+              className="w-full bg-[#1877F2]/5 border border-[#1877F2]/15 text-[#1877F2]/50 rounded-xl py-3 px-4 text-sm font-medium flex items-center gap-3 cursor-not-allowed opacity-60"
+              data-testid="button-login-facebook"
+            >
+              <FaFacebook className="w-5 h-5 shrink-0" />
+              <span className="flex-1 text-left">Continue with Facebook</span>
+              <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-500 border border-amber-500/20 tracking-wide uppercase shrink-0">
+                Coming Soon
+              </span>
+            </button>
+          </div>
+
+          {/* Meta — Coming Soon */}
+          <div className="relative">
+            <button 
+              type="button"
+              disabled
+              className="w-full bg-[#0082FB]/5 border border-[#0082FB]/15 text-foreground/50 rounded-xl py-3 px-4 text-sm font-medium flex items-center gap-3 cursor-not-allowed opacity-60"
+              data-testid="button-login-meta"
+            >
+              <SiMeta className="w-5 h-5 text-[#0082FB]/50 shrink-0" />
+              <span className="flex-1 text-left">Connect with Meta</span>
+              <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-500 border border-amber-500/20 tracking-wide uppercase shrink-0">
+                Coming Soon
+              </span>
+            </button>
+          </div>
         </div>
+
+        {/* Demo Login divider */}
+        <div className="w-full flex items-center gap-3 mt-6 mb-4">
+          <div className="h-[1px] flex-1 bg-border/60"></div>
+          <span className="text-xs text-muted-foreground/70 font-medium uppercase tracking-wider">or</span>
+          <div className="h-[1px] flex-1 bg-border/60"></div>
+        </div>
+
+        {/* Demo Login button */}
+        <button
+          type="button"
+          onClick={() => setLocation('/dashboard')}
+          className="w-full relative group flex items-center justify-center gap-2.5 rounded-xl py-3.5 px-4 text-sm font-semibold transition-all duration-200 active:scale-[0.98] overflow-hidden border border-indigo-500/30 hover:border-indigo-500/60 bg-indigo-500/10 hover:bg-indigo-500/15 text-indigo-400 hover:text-indigo-300"
+          data-testid="button-demo-login"
+        >
+          {/* Subtle animated shimmer */}
+          <span className="absolute inset-0 -translate-x-full group-hover:translate-x-full transition-transform duration-700 bg-gradient-to-r from-transparent via-indigo-400/10 to-transparent pointer-events-none" />
+          <Zap className="w-4 h-4 shrink-0 fill-current" />
+          Try Demo — No Login Required
+        </button>
 
         <p className="mt-8 text-sm text-muted-foreground text-center" data-testid="text-signup">
           Don't have an account?{' '}

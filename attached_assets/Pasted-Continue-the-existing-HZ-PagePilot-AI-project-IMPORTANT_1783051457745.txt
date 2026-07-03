@@ -1,0 +1,179 @@
+Continue the existing HZ PagePilot AI project.
+
+IMPORTANT:
+Do not create a new project.
+Analyze the existing codebase first.
+Never remove existing functionality.
+Only improve and extend the current system.
+Keep the code modular, scalable, production-ready and well documented.
+
+==========================
+PHASE 2.1
+SMART SCHEDULER
+==========================
+
+Build a professional Smart Scheduler system.
+
+Requirements:
+
+Every Facebook Page must have its own independent schedule.
+
+Support scheduling for hundreds of Pages.
+
+Each Page can have multiple scheduled posts.
+
+Every scheduled post must include:
+
+Video
+Caption
+Hashtags
+Scheduled Date
+Scheduled Time
+Time Zone
+Status
+Creator
+Retry Count
+
+Queue Status:
+
+Pending
+
+Scheduled
+
+Publishing
+
+Published
+
+Failed
+
+Retry
+
+Cancelled
+
+Completed
+
+Smart Time Gap
+
+Allow random posting intervals.
+
+Example:
+
+Page A
+7:30 PM
+
+Page B
+7:36 PM
+
+Page C
+7:44 PM
+
+Page D
+7:52 PM
+
+Never publish every Page at exactly the same time.
+
+Allow custom random intervals.
+
+Scheduling Modes
+
+Daily
+
+Weekly
+
+Monthly
+
+Custom Date
+
+Recurring Schedule
+
+Schedule Templates
+
+Allow saving reusable schedule templates.
+
+Users should create templates like:
+
+USA Morning
+
+USA Evening
+
+UK Prime Time
+
+Europe Peak Hours
+
+Weekend Schedule
+
+Custom Templates
+
+Bulk Scheduling
+
+Allow scheduling multiple Pages together.
+
+Allow different times for every Page.
+
+Schedule Manager
+
+Pause Schedule
+
+Resume Schedule
+
+Duplicate Schedule
+
+Delete Schedule
+
+Edit Schedule
+
+View Schedule History
+
+Validation
+
+Prevent duplicate scheduling.
+
+Prevent invalid dates.
+
+Prevent empty schedules.
+
+Dashboard
+
+Show:
+
+Upcoming Posts
+
+Today's Posts
+
+Failed Posts
+
+Retry Queue
+
+Scheduled Count
+
+Published Count
+
+Database
+
+Store scheduling data efficiently.
+
+Keep database normalized.
+
+Prepare architecture for AI learning in the next phase.
+
+Code Quality
+
+Write reusable code.
+
+Keep modules separated.
+
+Optimize performance.
+
+No duplicate logic.
+
+Do not break existing features.
+
+At the end:
+
+Review the implementation.
+
+Fix obvious issues.
+
+Provide a summary of completed modules.
+
+List remaining work for Phase 2.2.
